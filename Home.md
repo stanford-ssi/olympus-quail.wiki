@@ -12,3 +12,4 @@ Welcome to the olympus-quail wiki!
    * replace the feather_m0 folder found in "C:\Users\USRNAME\.platformio\packages\framework-arduinosam\variants"
 
 You should be able to connect to the board, program it, and see the Serial Monitor at this point.
+* For live plotting of the data and sending commands through a GUI I used SerialPlot (https://hackaday.io/project/5334-serialplot-realtime-plotting-software)
