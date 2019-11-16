@@ -1,6 +1,6 @@
 Welcome to the olympus-quail wiki!
 
-## How to get Started
+## How to get Started PC
 ### Step 1: Download this Stuff:
 
 * Visual Studio Code: https://code.visualstudio.com/ 
@@ -14,7 +14,7 @@ Welcome to the olympus-quail wiki!
 You should be able to connect to the board, program it, and see the Serial Monitor at this point.
 * For live plotting of the data and sending commands through a GUI I used SerialPlot (https://hackaday.io/project/5334-serialplot-realtime-plotting-software)
 
-# Software Install For Quail Mac
+## Software Install For Quail Mac
 ​
 1. Install visual studio code for mac [here](https://code.visualstudio.com/Download)
 2. Install the platformio plugin for visual studio code [here](https://platformio.org/platformio-ide)
